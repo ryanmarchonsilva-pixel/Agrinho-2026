@@ -1,0 +1,163 @@
+/* Configurações Gerais e Cores */
+:root {
+    --vermelho-principal: #990000;    /* Vermelho Agro Corp */
+    --vermelho-escuro: #660000;       /* Detalhes e Hovers */
+    --vermelho-claro: #ffe6e6;        /* Fundos leves */
+    --texto-escuro: #2b2b2b;          /* Máxima legibilidade */
+    --texto-claro: #ffffff;
+    --fundo-cinza: #fcfcfc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--fundo-cinza);
+    color: var(--texto-escuro);
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho */
+.main-header {
+    background-color: var(--vermelho-principal);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo {
+    color: var(--texto-claro);
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #ffcccc;
+}
+
+.nav-links a {
+    color: var(--texto-claro);
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #ffcccc;
+}
+
+.nav-links .btn-nav {
+    background-color: var(--vermelho-escuro);
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+/* Seção de Destaque (Hero) */
+.hero-section {
+    background: linear-gradient(135deg, var(--vermelho-escuro) 0%, var(--vermelho-principal) 100%);
+    color: var(--texto-claro);
+    padding: 80px 0;
+    text-align: center;
+    border-bottom: 5px solid var(--vermelho-escuro);
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    opacity: 0.9;
+}
+
+/* Área de Conteúdo/Textos */
+.content-section {
+    padding: 50px 0;
+}
+
+.agro-article {
+    background: #ffffff;
+    padding: 40px;
+    margin-bottom: 40px;
+    border-left: 6px solid var(--vermelho-principal);
+    border-radius: 0 8px 8px 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.agro-article h2 {
+    color: var(--vermelho-escuro);
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.article-body p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* Rodapé */
+.main-footer {
+    background-color: #1a0000;
+    color: #e6cccc;
+    padding: 40px 0 20px 0;
+    margin-top: 50px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #330000;
+}
+
+.footer-grid h3 {
+    color: var(--texto-claro);
+    margin-bottom: 15px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 14px;
+    color: #996666;
+}
+
+/* Responsividade Básica */
+@media (max-width: 768px) {
+    .header-flex {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .hero-content h1 {
+        font-size: 28px;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
